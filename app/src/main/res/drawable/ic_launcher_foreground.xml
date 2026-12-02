@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cincin ukur (merah-kuning-hijau) dengan petir putih di tengah -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M34.91,73.09 A27,27 0 0 1 34.91,34.91"
+        android:strokeColor="#E5484D"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M34.91,34.91 A27,27 0 0 1 73.09,34.91"
+        android:strokeColor="#F5B83D"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M73.09,34.91 A27,27 0 0 1 73.09,73.09"
+        android:strokeColor="#3DD68C"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M58,34 L44,58 L53,58 L50,76 L64,52 L55,52 Z"
+        android:fillColor="#FFFFFF" />
+</vector>
