@@ -65,6 +65,7 @@ class ChargeService : Service() {
     private var voltMv = 0
     private var tempC = 0f
     private var sessTmax = 0f
+    private var fullAlarmed = false
 
     private var lastNotifTitle = ""
     private var lastNotifText = ""
@@ -227,6 +228,15 @@ class ChargeService : Service() {
         if (level >= 0 && scale > 0) pct = level * 100f / scale
         voltMv = i.getIntExtra(BatteryManager.EXTRA_VOLTAGE, 0)
         tempC = i.getIntExtra(BatteryManager.EXTRA_TEMPERATURE, 0) / 10f
+
+        // alarm sekali saat penuh; siap lagi setelah dilepas dan turun di bawah 100%
+        val plugged = i.getIntExtra(BatteryManager.EXTRA_PLUGGED, 0) != 0
+        if (plugged && pct >= 100f && !fullAlarmed) {
+            fullAlarmed = true
+            tone(TONE_ALARM)
+        } else if (!plugged && pct < 100f) {
+            fullAlarmed = false
+        }
     }
 
     private fun doSample(t: Long) {
