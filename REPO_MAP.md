@@ -39,27 +39,27 @@ Format: L<baris> deklarasi.
 - L299 class StatusMeta(val label: String, val cls: String)
 - L301 fun statusMeta(key: String): StatusMeta
 
-## app/src/main/java/com/emrobinso/colokpas/ChargeService.kt (425 baris)
+## app/src/main/java/com/emrobinso/colokpas/ChargeService.kt (435 baris)
 - L36 class ChargeService : Service()
   - L38 companion object
-  - L73 private fun now(): Long
-  - L145 override fun onBind(intent: Intent?): IBinder?
-  - L147 override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int
-  - L149 override fun onCreate()
-  - L184 override fun onDestroy()
-  - L199 private fun isActive(): Boolean
-  - L202 private fun ensureLoop()
-  - L210 private fun acquireWl()
-  - L218 private fun releaseWl()
-  - L224 private fun readBattery(i: Intent)
-  - L232 private fun doSample(t: Long)
-  - L264 private fun checkScreen(t: Long)
-  - L280 private fun alertWake(why: String)
-  - L294 private fun tone(kind: Int)
-  - L311 private fun publish(t: Long)
-  - L365 private fun updateOverlay(t: Long, key: String)
-  - L391 private fun updateNotification(t: Long, key: String, best: Double?)
-  - L408 private fun buildNotification(title: String, text: String): Notification
+  - L74 private fun now(): Long
+  - L146 override fun onBind(intent: Intent?): IBinder?
+  - L148 override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int
+  - L150 override fun onCreate()
+  - L185 override fun onDestroy()
+  - L200 private fun isActive(): Boolean
+  - L203 private fun ensureLoop()
+  - L211 private fun acquireWl()
+  - L219 private fun releaseWl()
+  - L225 private fun readBattery(i: Intent)
+  - L242 private fun doSample(t: Long)
+  - L274 private fun checkScreen(t: Long)
+  - L290 private fun alertWake(why: String)
+  - L304 private fun tone(kind: Int)
+  - L321 private fun publish(t: Long)
+  - L375 private fun updateOverlay(t: Long, key: String)
+  - L401 private fun updateNotification(t: Long, key: String, best: Double?)
+  - L418 private fun buildNotification(title: String, text: String): Notification
 
 ## app/src/main/java/com/emrobinso/colokpas/HistoryStore.kt (109 baris)
 - L8 class HistoryItem( val startedAt: Long, val durMs: Long, val avg: Int, val max: Int, val flaps: Int, val tmax: Float, val reason: String, val attempts…
